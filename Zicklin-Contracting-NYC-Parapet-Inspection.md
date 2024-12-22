@@ -1,0 +1,3 @@
+NYC Parapet Inspections is an expert in facade and parapet evaluations for buildings in New York City. The website emphasizes services rendered in accordance with NYC's Local Law 11 to ensure structural integrity, safety, and compliance with city regulations. The company is staffed by licensed professionals who provide detailed inspection reports, repair recommendations, and consultation services tailored to the unique needs of property owners.
+
+The site also educates visitors on the importance of parapet maintenance, inspection schedules, and legal requirements. With a focus on safety and precision, NYC Parapet Inspections is reliable guidance for the management of commercial property or residential buildings to protect your investment and ensure peace of mind.
